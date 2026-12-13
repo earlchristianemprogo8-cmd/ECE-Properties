@@ -1,0 +1,10 @@
+{
+  "description": "Experience seamless and error-free interactions with this web application, designed for users seeking efficiency and reliability in their tasks.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

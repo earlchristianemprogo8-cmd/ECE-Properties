@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme inline {
+  --color-primary: var(--primary);
+  --color-primary-fg: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-muted-fg: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Outfit', system-ui, sans-serif;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+:root {
+  --background: #FAFAF7;
+  --foreground: #1C1A17;
+  --card: #FFFFFF;
+  --card-foreground: #1C1A17;
+  --primary: #C9903A;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F0EDE6;
+  --secondary-foreground: #4A4035;
+  --muted: #F0EDE6;
+  --muted-foreground: #8A7D6B;
+  --accent: #2D5016;
+  --accent-foreground: #FFFFFF;
+  --border: #E5E0D5;
+  --ring: #C9903A;
+  --radius: 8px;
+
+  /* Status colors */
+  --status-pending: #F59E0B;
+  --status-confirmed: #059669;
+  --status-downpayment: #3B82F6;
+  --status-amortization: #8B5CF6;
+  --status-paid: #10B981;
+  --status-cancelled: #EF4444;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Outfit', system-ui, sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--muted-foreground); }
+
+/* Smooth scrollbar hide */
+.scrollbar-hide { scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
+/* Typography */
+.font-display { font-family: 'Playfair Display', Georgia, serif; }
+.font-sans { font-family: 'Outfit', system-ui, sans-serif; }
+
+/* Status badge base */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+.status-pending { background: #FEF3C7; color: #92400E; }
+.status-confirmed { background: #D1FAE5; color: #065F46; }
+.status-downpayment { background: #DBEAFE; color: #1E40AF; }
+.status-amortization { background: #EDE9FE; color: #5B21B6; }
+.status-paid { background: #D1FAE5; color: #065F46; }
+.status-cancelled { background: #FEE2E2; color: #991B1B; }
+
+/* Admin theme */
+.admin-theme {
+  --background: #0F1629;
+  --foreground: #E8EAF0;
+  --card: #1A2340;
+  --card-foreground: #E8EAF0;
+  --primary: #4F8EF7;
+  --primary-foreground: #FFFFFF;
+  --secondary: #1E2D4A;
+  --secondary-foreground: #A0AABF;
+  --muted: #1A2340;
+  --muted-foreground: #6B7A99;
+  --border: #2A3A5C;
+  --ring: #4F8EF7;
+}
+
+/* Smooth page transitions */
+.page-enter {
+  animation: fadeUp 0.3s ease-out;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Input base */
+input, select, textarea {
+  font-family: 'Outfit', system-ui, sans-serif;
+}
